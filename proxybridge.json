@@ -13,9 +13,9 @@
     "release_notes": "https://github.com/InterceptSuite/ProxyBridge/releases/tag/v4.1.0_Linux"
   },
   "macos": {
-    "version": "4.1.3",
-    "release_date": "2026-11-13",
-    "download": "https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.1.3_Macos/ProxyBridge-v4.1.3-Universal-Installer.pkg",
-    "release_notes": "https://github.com/InterceptSuite/ProxyBridge/releases/tag/v4.1.3_Macos"
+    "version": "4.2.0",
+    "release_date": "2026-12-04",
+    "download": "https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.2.0_Macos/ProxyBridge-v4.2.0-Universal-Installer.pkg",
+    "release_notes": "https://github.com/InterceptSuite/ProxyBridge/releases/tag/v4.2.0_Macos"
   }
 }
