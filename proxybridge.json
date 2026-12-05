@@ -6,16 +6,16 @@
     "release_notes": "https://github.com/InterceptSuite/ProxyBridge/releases/tag/v4.4.0_Windows"
   },
   "linux": {
-    "version": "4.1.0",
-    "release_date": "2026-11-14",
-    "download": "https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.1.0_Linux/ProxyBridge-Linux-x64-v4.1.0_Linux.tar.gz",
-    "download_arm64": "https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.1.0_Linux/ProxyBridge-Linux-arm64-v4.1.0_Linux.tar.gz",
-    "release_notes": "https://github.com/InterceptSuite/ProxyBridge/releases/tag/v4.1.0_Linux"
+    "version": "4.2.0",
+    "release_date": "2026-12-05",
+    "download": "https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.2.0_Linux/ProxyBridge-Linux-x64-v4.2.0_Linux.tar.gz",
+    "download_arm64": "https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.2.0_Linux/ProxyBridge-Linux-arm64-v4.2.0_Linux.tar.gz",
+    "release_notes": "https://github.com/InterceptSuite/ProxyBridge/releases/tag/v4.2.0_Linux"
   },
   "macos": {
-    "version": "4.2.0",
-    "release_date": "2026-12-04",
-    "download": "https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.2.0_Macos/ProxyBridge-v4.2.0-Universal-Installer.pkg",
-    "release_notes": "https://github.com/InterceptSuite/ProxyBridge/releases/tag/v4.2.0_Macos"
+    "version": "4.3.0",
+    "release_date": "2026-12-05",
+    "download": "https://github.com/InterceptSuite/ProxyBridge/releases/download/v4.3.0_Macos/ProxyBridge-v4.3.0-Universal-Installer.pkg",
+    "release_notes": "https://github.com/InterceptSuite/ProxyBridge/releases/tag/v4.3.0_Macos"
   }
 }
